@@ -1,0 +1,13 @@
+{
+  "user": [
+    {
+      "name":"Aatharshiya",
+      "email":"aatharshiyas@gmail.com",
+      "password":"20-Jan-2007",
+      "role":"student",
+      "id":1
+    }
+  ],
+  "courses": [],
+  "enrollment": []
+}
